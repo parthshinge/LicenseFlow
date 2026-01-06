@@ -1,16 +1,60 @@
-# React + Vite
+# 🛡️ LicenseFlow
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Ship Code Fast, Stay Compliant.**
 
-Currently, two official plugins are available:
+LicenseFlow is an AI-powered compliance platform designed to help developers and engineering teams instantly validate open-source licenses, detect risks, and automate compliance workflows.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![LicenseFlow Banner](./public/hero-screenshot.png) *(Note: Add a screenshot here if available)*
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+-   **🤖 AI Recommendations**: intelligent suggestions for the safest open-source licenses based on your project goals.
+-   **🔍 Automated Scanning**: Instantly audit `package.json` or repositories for license conflicts and vulnerabilities.
+-   **🛡️ Compliance Shield**: Generate audit-ready reports and auto-create legal notices to protect against IP litigation.
+-   **⚡ Real-time Analysis**: Immediate feedback on dependency risks (e.g., MIT vs GPL conflicts).
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+-   **Frontend**: React.js (v18+)
+-   **Build Tool**: Vite
+-   **Styling**: Custom CSS Design System (Glassmorphism & animated gradients)
+-   **Icons**: SVG Icons
+
+## 🏃‍♂️ Getting Started
+
+### Prerequisites
+
+-   Node.js (v16 or higher)
+-   npm or yarn
+
+### Installation
+
+1.  Clone the repository:
+    ```bash
+    git clone https://github.com/parthshinge/LicenseFlow.git
+    cd LicenseFlow
+    ```
+
+2.  Install dependencies:
+    ```bash
+    npm install
+    ```
+
+3.  Start the development server:
+    ```bash
+    npm run dev
+    ```
+
+4.  Open your browser and visit `http://localhost:5173`.
+
+## 📸 Screenshots
+
+*(To be added)*
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+---
+
+Built with ❤️ by [Parth Shinge](https://github.com/parthshinge)
