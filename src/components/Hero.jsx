@@ -3,7 +3,7 @@ import React from 'react';
 
 const Hero = () => {
     return (
-        <section className="hero-section">
+        <section id="home" className="hero-section">
             <div className="hero-glow"></div>
             <div className="container grid md:grid-cols-2 gap-8 items-center" style={{ minHeight: 'calc(100vh - 80px)', paddingTop: '100px' }}>
 
